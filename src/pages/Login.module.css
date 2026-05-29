@@ -1,0 +1,118 @@
+.loginwrapper {
+    display: flex;
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Lado visual */
+.loginhero {
+    flex: 1;
+    background: linear-gradient(140deg, rgba(0,0,0,0.7), rgba(0,166,214,0.3)),
+                url("data:image/png;base64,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");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;
+    padding: 50px;
+    color: #fff;
+}
+
+.loginherotext h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.loginherotext p {
+    font-size: 1.1rem;
+    color: #e0e0e0;
+}
+
+/* Área do formulário */
+.loginpanel {
+    flex: 1;
+    background: #F2F2F2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logincard {
+    width: 100%;
+    max-width: 380px;
+    padding: 30px;
+    background: #FFFFFF;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 166, 214, 0.15);
+}
+
+/* Header */
+.loginheader {
+    margin-bottom: 25px;
+    color: #00A6D6;
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+
+/* Inputs */
+.formgroup {
+    margin-bottom: 18px;
+}
+
+.formgroup label {
+    font-size: 0.85rem;
+    color: #333;
+}
+
+.formgroup input {
+    width: 100%;
+    margin-top: 5px;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    background: #fff;
+    color: #000;
+}
+
+.formgroup input:focus {
+    border-color: #00A6D6;
+    box-shadow: 0 0 8px rgba(0, 166, 214, 0.3);
+    outline: none;
+}
+
+/* Botão */
+.loginbutton {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 6px;
+    background: #00A6D6;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.loginbutton:hover {
+    background: #008bb5;
+}
+
+/* Link */
+.loginlink {
+    display: block;
+    text-align: center;
+    margin-top: 18px;
+    color: #00A6D6;
+    text-decoration: none;
+    font-size: 0.85rem;
+}
+
+.loginlink:hover {
+    text-decoration: underline;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .loginhero {
+        display: none;
+    }
+}
